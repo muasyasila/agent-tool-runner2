@@ -1,0 +1,10 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      USE_AI: "false"
+      DATABASE_URL: "sqlite:///./agent_runs.db"
+
